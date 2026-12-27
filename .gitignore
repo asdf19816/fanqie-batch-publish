@@ -1,0 +1,8 @@
+node_modules/
+state/
+chrome-profile/
+edge-profile/
+*.log
+screenshots/
+publish-state*.json
+.env
